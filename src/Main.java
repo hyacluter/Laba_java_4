@@ -7,9 +7,9 @@ public class Main {
             System.out.println("1. Обобщённая коробка");
             System.out.println("2. Сравнимое");
             System.out.println("3. Поиск максимума");
-            System.out.println("4. Функция (map)");
+            System.out.println("4. Функция");
             System.out.println("5. Фильтр");
-            System.out.println("6. Сокращение (reduce)");
+            System.out.println("6. Сокращение");
             System.out.println("7. Коллекционирование");
             System.out.println("0. Выход");
             System.out.print("Выбор: ");
